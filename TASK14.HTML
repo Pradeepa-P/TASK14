@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM Manipulation</title>
+    </head>
+    <body>
+        <h1 id="main">WELCOME TO DOM FUNCTIONS</h1>
+        <div id="content" class="info" style="font-style: italic; background-color: darkblue; color: aliceblue;"></div>
+        <p class="info" style="font-size: larger; color: darkmagenta;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur, quibusdam.</p>
+         
+        <button onclick="elementbyid()">GETELEMENTBYID</button>
+        <button onclick="queyselectorall()">QUERY SELECTOR ALL</button>
+        <script>
+            function elementbyid(){
+                const title=document.getElementById("main");
+                title.textContent="Change using getElementById";
+            }
+            function queyselectorall(){
+                const paras=document.querySelectorAll(".info");
+                paras.forEach((p,i) =>{
+                    p.textContent = `Paragraph ${i + 1} updated using queryselectorall`;
+
+                });
+
+            }
+
+        </script>
+    </body>
+</html>
